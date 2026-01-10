@@ -12,7 +12,7 @@ MODEL_PATH = "house_price_model.pkl"
 MODEL_URL = "https://drive.google.com/uc?export=download&id=1UT3QJrjFEu8xbjuXi2jLQY3gqj3p6-IK"
 
 LOCATIONS_PATH = "locations.pkl"
-LOCATIONS_URL = "https://drive.google.com/uc?export=download&id=YOUR_LOCATIONS_FILE_ID"  # replace with your ID
+LOCATIONS_URL = "https://drive.google.com/drive/folders/1kAk52_EGsuOh2nsqHxs1cU_CmGuDKQzy"  # replace with your ID
 
 if not os.path.exists(MODEL_PATH):
     st.info("Downloading model...")

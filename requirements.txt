@@ -3,4 +3,6 @@ numpy
 scikit-learn
 category_encoders
 plotly
-streamlit
+joblib
+gdown
+
